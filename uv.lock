@@ -24,7 +24,7 @@ dev = [
 [package.metadata]
 
 [package.metadata.requires-dev]
-dev = [{ name = "plasma-wiki", specifier = "==1.9.0" }]
+dev = [{ name = "plasma-wiki", specifier = "==1.10.0" }]
 
 [[package]]
 name = "colorama"
@@ -58,15 +58,15 @@ wheels = [
 
 [[package]]
 name = "plasma-wiki"
-version = "1.9.0"
+version = "1.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/76/26/01fd4e02fa48f94335bfa9b96cccd47380dfe68b617c26e514600e8a12a9/plasma_wiki-1.9.0.tar.gz", hash = "sha256:25615aef9fbffa15f703016b3b11696beb5a15ba73655e1e47dd4e74e007e0fa", size = 211059, upload-time = "2026-10-25T18:47:33.34Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/54/b5/de8918c040e439c148845bad55c6ae3947d59abcfe4e8123d4d3150ad725/plasma_wiki-1.10.0.tar.gz", hash = "sha256:e44a11869a424f8df1eea0cd0f0c942affb38e3897fb73e8a4be542ccf52dbf0", size = 215032, upload-time = "2026-11-27T22:29:31.763Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/bf/c3efddb4dca3451faa0da1566a7a22265db3d143acc5a20044b65137468f/plasma_wiki-1.9.0-py3-none-any.whl", hash = "sha256:d6915e6ad1c7f5b584573daead51d7d6f4286d8072b3b5ed72a6241401a5f0e6", size = 192500, upload-time = "2026-10-25T18:47:31.823Z" },
+    { url = "https://files.pythonhosted.org/packages/d8/c6/ed2c60b02f19bb551de0004cfd63c7f731ff6c6bd7d547cc6b38026460e7/plasma_wiki-1.10.0-py3-none-any.whl", hash = "sha256:1542b54ee5cc2db2e8f558f546199712c307820291a13f03e849d83abdcb11ad", size = 195454, upload-time = "2026-11-27T22:29:30.487Z" },
 ]
 
 [[package]]
